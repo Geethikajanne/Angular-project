@@ -1,0 +1,25 @@
+<p>table works!</p>
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    @for (user of saveUser; track user.name) {
+    <tr>
+      <td>{{ user.name }}</td>
+      <td>{{ user.email }}</td>
+    </tr>
+    } 
+    
+    @if (displayUser) {
+    <tr class="live-preview">
+      <td>{{ displayUser.name }}</td>
+      <td>{{ displayUser.email }}</td>
+    </tr>
+    }
+  </tbody>
+</table>

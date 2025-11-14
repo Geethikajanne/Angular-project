@@ -1,0 +1,12 @@
+
+<div class="dashboard-container">
+  <div class="form-section">
+    <h2>Form</h2>
+    <app-form (saveUser)="addUser($event)" (displayUser)="updateRow($event)"></app-form>
+  </div>
+
+  <div class="table-section">
+    <h2>Table</h2>
+    <app-table [saveUser]="saveUser" [displayUser]="displayUser"></app-table>
+  </div>
+</div>

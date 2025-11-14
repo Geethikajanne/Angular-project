@@ -1,0 +1,19 @@
+.header {
+  
+  display: flex;
+  width: 100%;
+  background-color: #dc6196; 
+  color: rgb(14, 12, 1);
+  padding: 15px 20px;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.header-title {
+  text-align:center;
+}
